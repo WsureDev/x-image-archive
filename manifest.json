@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "publicationDate": "2026-12-14",
+  "publicationDate": "2026-12-15",
   "timezone": "Asia/Shanghai",
-  "records": 29269,
+  "records": 29711,
   "weeks": [
     {
       "path": "weeks/2026-W44.jsonl",
@@ -38,6 +38,11 @@
       "path": "weeks/2026-W50.jsonl",
       "records": 6046,
       "sha256": "9fd2ae84af52cb93236d25267fddcd024f9fa6eda021f869e343246aadb29d3d"
+    },
+    {
+      "path": "weeks/2026-W51.jsonl",
+      "records": 442,
+      "sha256": "af47670d7d7cc7067c2769ecec55428862c79a032919907f866942beaf1e7d41"
     }
   ]
 }
